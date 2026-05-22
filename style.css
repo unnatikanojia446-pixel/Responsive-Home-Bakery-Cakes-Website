@@ -1,0 +1,689 @@
+ @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    background-color: rgb(234, 221, 207);
+}
+
+.home{
+    background-color: pink;
+    color: rgb(141, 85, 85);
+    height: 50px;
+    width: 100%;
+    text-align:center;
+    font-family: 'Poppins',sans-serif;
+    top: 0;
+    position: sticky;
+    padding: 10px 0;
+}
+.home a{
+    color: rgb(141, 85, 85);
+    margin: 20px;
+    text-decoration: none;
+    font-size: 25px;
+    padding-top: 20px;
+}
+.home a:hover{
+    color: rgb(84, 50, 50);
+}
+.start{
+   text-align: center;
+}
+.start h1{
+    text-align: center;
+    color: rgb(215, 103, 122);
+    font-size: 60px;
+    font-family: "Playfair",serif;
+    margin-top: 50px;
+}
+.start h2{
+    color: rgb(84, 50, 50);
+    font-size: 40px;
+    font-family: 'Playfair', serif;
+    margin-top: 60px;
+}
+.start h3{
+    font-size: 30px;
+    font-weight: 100;
+    color: rgb(199, 72, 72);
+    font-family: 'Playfair',serif;
+    margin-top: 5px;
+}
+.start h5{
+    background-color: rgb(167, 218, 239);
+    color: rgb(17, 172, 234);
+    border: 2px dashed rgb(17, 172, 234);
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 15px;
+    display: inline-block;
+    font-size: 25px;
+    height: 30px;
+    width: auto;
+    line-height: 1.2;
+    margin-top: 20px;
+    margin-bottom: 70px;
+}
+.container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           /
+}
+.left{
+    text-align: left;
+}
+.left h1{
+    font-family: 'Playfair',serif;
+    font-size: 50px;
+    color:rgb(141, 46, 62) ;
+    max-width: 25ch;
+    margin-left: 40px;
+    margin-top: -250px;
+}
+.left h2{
+    font-size: 30px;
+    font-weight: 100;
+    color:rgb(153, 72, 85);
+    margin-left: 40px;
+    margin-top: 30px;
+}
+.left h4{
+    font-size: 20px;
+    font-family: 'Poppins',sans-serif;
+    background-color: rgb(251, 149, 164);
+    color: rgb(121, 55, 55);
+    border-radius: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    display: inline-block;
+    height: 30px;
+    margin-left: 40px;
+    margin-top: 60px;
+    border: 2px dashed rgb(255, 97, 123);
+}
+.right{
+    text-align: right;
+}
+.right img{
+    height: 500px;
+    width: auto;
+    border-radius: 20px;
+}
+.why-us{
+    background-color: rgb(160, 237, 160);
+    border: 2px dashed rgb(0, 74, 0);
+    margin-left: 130px;
+    margin-right: 130px;
+    text-align: center;
+    border-radius: 20px;
+    height: 100px;
+    margin-top: 50px;
+    font-family: 'Playfair',serif;
+    
+}
+.why-us h3{
+    font-size: 30px;
+    color: rgb(0, 74, 0);
+}
+.why-us p{
+   background-color: white;
+   color: black;
+   border-radius: 30px;
+   display: inline-block;
+   font-size: 20px;
+   margin: 20px;
+   padding-left: 20px;
+   padding-right: 20px;
+}
+.bestseller {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    padding: 40px 20px;
+    font-family: 'Playfair',serif;
+}
+.bestseller  div {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    width: 300px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f0e6df;
+}
+.bestseller  div:hover {
+    box-shadow: 0 12px 30px rgba(220, 190, 180, 0.3);
+}
+.bestseller  div img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background-color: #eaeaea;
+}
+.bestseller  div h4 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #474240;
+    line-height: 1.5;
+    margin: 20px 20px 10px 20px;
+    flex-grow: 1;
+}
+.bestseller  div h5:nth-of-type(1) {
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #b0a491;
+    margin: 0 20px;
+}
+.bestseller  div h5:nth-of-type(2) {
+    font-size: 20px;
+    color: #496856;
+    background-color: #cdf7df;
+    margin: 8px 20px 20px 20px;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+}
+.bestseller a {
+    display: inline-block;
+    width: 200px;
+    height: 30px;
+    text-align: center;
+    margin-top: 20px;
+    background-color: pink;
+    color: rgb(158, 72, 72);
+    text-decoration: none;
+    font-size: 25px;
+    border-radius: 20px;
+    border: 2px dashed rgb(252, 119, 141);
+}
+.bestseller a:hover {
+    background-color: rgb(255, 150, 167);
+    color: rgb(113, 52, 52);
+} 
+.order{
+   background-color: rgb(220, 186, 254);
+    margin-left: 200px;
+    margin-right: 200px;
+    text-align: center;
+    border-radius: 20px;
+    height: 250px;
+    margin-top: 50px;
+    border: 2px dashed rgb(69, 27, 111) ;
+}
+.order h1{
+    color:rgb(69, 27, 111) ;
+    font-size: 30px;
+     font-family: 'Playfair',serif;
+     margin-bottom: 30px;
+     padding-top: 30px;
+}
+.order p{
+    font-size: 20px;
+    color: black;
+    margin-bottom: 20px;
+}
+.order p:nth-of-type(3){
+    color: rgb(220, 51, 79);
+}
+.mini h1 {
+    text-align: center;
+    font-family: 'Playfair', serif;
+    color: rgb(239, 157, 49);
+    margin-bottom: 20px;
+    width: 100%;
+    margin-top: 40px;
+}
+.miniphoto{
+    display: flex;
+    justify-content: center;
+}
+.miniphoto img{
+    height: 150px;
+    width: auto;
+    border-radius: 20px;
+    margin: 10px;
+}
+footer{
+    text-align: center;
+    padding: 7px;
+    background-color: #cda2ab;
+    color: black;
+    font-size: 15px;
+}
+main .heading{
+    text-align: center;
+}
+main .heading h1{
+    color: rgb(237, 102, 125);
+    font-family: 'Playfair',serif;
+    font-size: 50px;
+    margin-top: 40px;
+}
+main .heading h2{
+    color: rgb(255, 125, 125);
+    font-weight: 60;
+    margin-top: 30px;
+    font-size: 30px;
+}
+main .heading p{
+    color: brown;
+    font-weight: 100;
+    margin-top: 10px;
+    font-size: 20px;
+    background-color: rgb(241, 241, 134);
+    border-radius: 20px;
+    display: inline-block;
+    height: 30px;
+    width: 300px;
+}
+main h2{
+    color: rgb(81, 30, 30);
+    font-size: 40px;
+    text-align:center;
+    margin: 20px;
+    font-family: 'Playfair', serif;
+    width: 100%;
+    display: block;
+}
+
+.chocolate{border: 2px dashed rgb(112, 65, 65);}
+.vannilacake{border: 2px dashed rgb(145, 91, 21);}
+.redvelvet{border: 2px dashed rgb(77, 0, 0);}
+.strawberry{border: 2px dashed rgb(234, 76, 102);}
+.children{border: 2px dashed rgb(156, 75, 226);}
+.mangocake{border: 2px dashed rgb(231, 178, 32);}
+.blueberry{border:2px dashed rgb(41, 172, 224);}
+
+.chocolate, .vannilacake, .redvelvet, .strawberry,  .children, .mangocake{
+    display: flex;
+    border-radius:20px ;
+    flex-wrap: wrap;
+    text-align: center;
+    margin-left: 260px;
+    margin-right: 260px;
+}
+.blueberry{
+    margin-left: 600px;
+    margin-right: 600px;
+    border-radius: 20px;
+}
+.choco, .vannila, .red, .berry, .child, .mango, .blue{
+    background-color: white;
+    border-radius: 20px;
+    margin: 10px;
+}
+main img{
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+    margin: 5px;
+}
+.chocolate h3, .vannilacake h3, .redvelvet h3, .strawberry h3,  .children h3, .mangocake h3, .blueberry h3{
+    color: rgb(252, 106, 106);
+    font-size: 30px;
+}
+.choco p, .vannila p, .red p, .berry p, .child p, .mango p, .blue p{
+    max-width: 29ch;
+    font-size: 20px;
+    font-weight: 100;
+    align-items: center;
+    color: rgb(65, 28, 28);
+}
+.choco h4, .vannila h4, .red h4, .berry h4,  .child h4, .mango h4, .blue h4{
+     font-size: 20px;
+    color: #496856;
+    background-color: #cdf7df;
+    margin: 8px 20px 20px 20px;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+}
+main a{
+    display: block;
+    width: 200px;
+    height: 30px;
+    text-align: center;
+    margin: 20px auto 10px auto;
+    background-color: pink;
+    color:rgb(158, 72, 72);
+    text-decoration: none;
+    font-size: 25px;
+    border-radius: 20px;
+    border: 2px dashed rgb(252, 119, 141);
+}
+main a:hover{
+    background-color: rgb(250, 125, 146);
+    color:rgb(145, 30, 30) ;
+}
+main h3{
+    text-align: center;
+    color: rgb(241, 68, 97);
+    font-size: 25px;
+}
+.soon{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.others{
+    min-width: 220px;
+    background-color: rgb(173, 219, 238);
+    max-width: 300px;
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    margin: 15px;
+}
+
+.others:nth-child(1) { border-right: 4px solid #f78473; }
+.others:nth-child(2) { border-right: 4px solid rgb(225, 158, 70); }
+.others:nth-child(3) { border-right: 4px solid rgb(222, 169, 100); }
+.others:nth-child(4) { border-right: 4px solid #f3b165; }
+
+.others h2 {
+    font-size: 22px;
+    color: #4a4e69;
+    margin: 0 0 10px 0;
+    font-weight: 500;
+}
+main.contact {
+    max-width: 1000px;
+    margin: 64px auto;
+    padding: 0 32px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4a332d; 
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 64px;
+    align-items: start;
+    border: 2px dashed rgb(78, 18, 18);
+    border-radius: 20px;
+}
+
+main.contact h1 {
+    grid-column: 1 / -1;
+    font-size: 45px; 
+    color: #c25975; 
+    margin-bottom: 8px;
+    font-weight: 700;
+    align-items: center;
+    font-family: 'Playfair',serif;
+}
+
+main.contact h2 {
+    grid-column: 1 / -1;
+    font-size: 25px; 
+    color: #703123; 
+    font-weight: 400;
+    margin-bottom: 32px;
+}
+
+.leftcontact {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background-color: #fdf6f6;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.02);
+}
+
+.leftcontact h3 {
+    font-size: 18px; 
+    color: #4a2015; 
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.leftcontact h4 {
+    font-size: 22px; 
+    color: #c25975; 
+    margin: -8px 0 8px 0;
+    font-weight: 600;
+}
+
+.rightcontact {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.rightcontact label {
+    font-size: 14px; 
+    font-weight: 600;
+    color: #6a2a1a; 
+    margin-bottom: -8px;
+}
+
+.rightcontact input[type="text"],
+.rightcontact input[type="email"],
+.rightcontact input[type="tel"],
+.rightcontact textarea {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #e8e8e8;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 16px;
+    color: #333333;
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.rightcontact input:focus,
+.rightcontact textarea:focus {
+    outline: none;
+    border-color: #c25975; 
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(194, 89, 117, 0.2);
+}
+
+.rightcontact ::placeholder {
+    color: #b0b0b0;
+    font-size: 15px;
+}
+
+.rightcontact textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.rightcontact button{
+    background-color: #d35c7c; 
+    color: #ffffff; 
+    font-size: 17px; 
+    font-weight: 600;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 16px;
+    box-shadow: 0 4px 12px rgba(194, 89, 117, 0.3);
+    margin-bottom: 30px;
+}
+
+.rightcontact button:hover {
+    background-color: #ee7190;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(194, 89, 117, 0.5);
+}
+
+.rightcontact button:active {
+    transform: translateY(0);
+}
+@media screen and (max-width: 1200px) {
+    .chocolate, .vannilacake, .redvelvet, .strawberry, .children, .mangocake {
+        margin-left: 40px;
+        margin-right: 40px;
+        justify-content: center;
+    }
+    .blueberry {
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .container {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+    .left {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    .left h1 {
+        margin-top: 0;
+        margin-left: 0;
+        max-width: 100%;
+    }
+    .left h2 {
+        margin-left: 0;
+    }
+    .left h4 {
+        margin-left: 0;
+    }
+    .right {
+        text-align: center;
+        width: 100%;
+    }
+    .right img {
+        max-width: 100%;
+        height: auto;
+    }
+    main.contact {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin: 40px 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .home {
+        height: 60px;
+        width: auto;
+        padding: 15px 10px;
+    }
+    .home a {
+        display: inline-block;
+        margin: 5px 10px;
+        font-size: 18px;
+        padding-top: 0;
+    }
+    .start h1 {
+        font-size: 40px;
+        margin-top: 30px;
+    }
+    .start h2 {
+        font-size: 28px;
+        margin-top: 30px;
+    }
+    .start h3 {
+        font-size: 22px;
+    }
+    .start h5 {
+        font-size: 18px;
+        padding-left: 20px;
+        padding-right: 20px;
+        margin-bottom: 40px;
+        height: 50px;
+    }
+    .why-us {
+        margin-left: 20px;
+        margin-right: 20px;
+        height: auto;
+        padding: 20px 10px;
+    }
+    .why-us p {
+        margin: 10px;
+        font-size: 16px;
+    }
+    .order {
+        margin-left: 20px;
+        margin-right: 20px;
+        height: auto;
+        padding: 20px;
+    }
+    .order h1 {
+        font-size: 24px;
+        padding-top: 0;
+        margin-bottom: 15px;
+    }
+    .order p {
+        font-size: 16px;
+    }
+    .miniphoto {
+        flex-wrap: wrap;
+    }
+    .miniphoto img {
+        height: 120px;
+    }
+    main .heading h1 {
+        font-size: 36px;
+    }
+    main .heading h2 {
+        font-size: 24px;
+    }
+    main h2 {
+        font-size: 28px;
+    }
+    .soon {
+        flex-wrap: wrap;
+        padding: 0 20px;
+    }
+    .others {
+        width: 100%;
+        max-width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .start h1 {
+        font-size: 32px;
+    }
+    .left h1 {
+        font-size: 34px;
+    }
+    .bestseller div {
+        width: 100%;
+    }
+    main img {
+        width: 100%;
+        height: auto;
+    }
+    .choco p, .vannila p, .red p, .berry p, .child p, .mango p, .blue p {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+    main.contact {
+        padding: 20px;
+    }
+    main.contact h1 {
+        font-size: 32px;
+    }
+    main.contact h2 {
+        font-size: 20px;
+    }
+    .leftcontact {
+        padding: 20px;
+    }
+}

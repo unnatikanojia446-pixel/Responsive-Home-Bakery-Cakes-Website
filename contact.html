@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact us</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <header class="home">
+       <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+    </header>
+    <main class="contact">
+        <h1>Get in touch</h1>
+        <h2>Have a question or want a custom cake? Drop us a message!</h2>
+        <div class="leftcontact">
+            <h3>Contact Details</h3>
+            <h4>websites_by_kanika</h4>
+            <h3>location: Delhi | We deliver nearby</h3>
+            <h3>Timings: 10 AM - 8 PM,All days</h3>
+        </div>
+
+        <form action="https://formspree.io/f/xwvzkwwk" method="POST" class="rightcontact">
+  
+             <label>Your Name</label>
+             <input type="text" name="name" placeholder="Enter your name" required>
+
+             <label>Your Email</label>
+             <input type="email" name="_replyto" placeholder="Enter your email" required>
+
+             <label>Phone Number</label>
+             <input type="tel" name="phone" placeholder="WhatsApp number" required>
+
+             <label>Message</label>
+             <textarea name="message" rows="10" cols="30" placeholder="Which cake? Any custom design?" required></textarea>
+
+ 
+            <input type="hidden" name="_subject" value="New Cake Order from Website!">
+            <input type="hidden" name="_next" value="https://tumhari-website.com/thankyou.html">
+
+            <button type="submit">Send Message</button>
+        </form>
+    </main>
+     <footer>
+    <p>&copy; 2026 Cake Shop Amritsar | </p>
+</footer>
+    
+</body>
+</html>
